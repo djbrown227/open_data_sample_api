@@ -1,0 +1,4 @@
+venv/
+__pycache__/
+.env
+mta_random_days_20.csv
